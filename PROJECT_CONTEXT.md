@@ -78,11 +78,14 @@ Não assumir que todos os diretórios ou arquivos ilustrativos continuam present
 
 ### Responsabilidade dos principais arquivos
 
-- `src/main.tsx`: ponto de entrada da aplicação React.
-- `src/App.tsx`: componente principal da aplicação.
-- `src/App.css`: estilos associados ao componente principal.
-- `src/index.css`: estilos globais e configuração de estilos.
-- `src/assets/`: recursos estáticos utilizados pela aplicação.
+- `src/main.tsx`: ponto de entrada da aplicação e configuração do BrowserRouter.
+- `src/App.tsx`: componente principal e integração com as rotas.
+- `src/routes/index.tsx`: definição das rotas da aplicação.
+- `src/layouts/`: layouts compartilhados entre páginas.
+- `src/pages/`: páginas da aplicação.
+- `src/index.css`: estilos globais e importação do Tailwind CSS.
+- `public/`: recursos estáticos acessíveis publicamente.
+- `index.html`: documento HTML principal da aplicação.
 - `vite.config.ts`: configuração do Vite.
 - `tsconfig.json`: configuração do TypeScript.
 - `package.json`: dependências e scripts disponíveis.
@@ -210,6 +213,7 @@ O projeto está sendo desenvolvido como um template frontend reutilizável.
 - Organização inicial da estrutura.
 - Documentação técnica.
 - Boas práticas de desenvolvimento.
+- React Router DOM.
 
 ### Não implementado ou não definido como padrão
 
@@ -222,7 +226,6 @@ Os itens abaixo não devem ser considerados funcionalidades existentes:
 - Autenticação.
 - Autorização.
 - Gerenciamento global de estado.
-- React Router DOM.
 - Axios.
 - Integrações com inteligência artificial.
 - Arquitetura de serviços.
