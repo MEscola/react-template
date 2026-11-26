@@ -40,27 +40,34 @@ Não manter números de versão duplicados neste documento.
 - Não utilizar Next.js neste template.
 - Não adicionar backend à estrutura atual sem uma decisão arquitetural específica.
 - Não introduzir bibliotecas adicionais sem necessidade comprovada.
+- Utilizar a API Fetch nativa para requisições HTTP simples.
+- Não incluir Axios como dependência padrão; adicionar somente quando houver necessidade comprovada.
+- React Router DOM para gerenciamento de rotas da aplicação.
+
 
 ## 3. Estrutura atual
 
-Estrutura conhecida do projeto:
+Estrutura atual do projeto:
 
 ```text
 react-template/
 ├── public/
+│   └── favicon.svg
 ├── src/
-│   ├── assets/
-│   │   ├── hero.png
-│   │   ├── react.svg
-│   │   └── vite.svg
-│   ├── App.css
+│   ├── layouts/
+│   │   └── MainLayout.tsx
+│   ├── pages/
+│   │   ├── AboutPage.tsx
+│   │   ├── HomePage.tsx
+│   │   └── NotFoundPage.tsx
+│   ├── routes/
+│   │   └── index.tsx
 │   ├── App.tsx
 │   ├── index.css
 │   └── main.tsx
-├── .gitignore
+├── index.html
 ├── package.json
 ├── package-lock.json
-├── tsconfig.json
 ├── vite.config.ts
 └── ...
 ```
@@ -215,7 +222,7 @@ Os itens abaixo não devem ser considerados funcionalidades existentes:
 - Autenticação.
 - Autorização.
 - Gerenciamento global de estado.
-- React Router.
+- React Router DOM.
 - Axios.
 - Integrações com inteligência artificial.
 - Arquitetura de serviços.
